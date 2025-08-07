@@ -1,0 +1,907 @@
+/* Professional Application Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    background: #1e1e1e;
+    color: #cccccc;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* Professional Header */
+.app-header {
+    background: #2d2d30;
+    border-bottom: 1px solid #3e3e42;
+    padding: 0 20px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.logo-icon {
+    color: #00d4aa;
+    font-size: 20px;
+}
+
+.header-nav {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-item {
+    color: #cccccc;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-item:hover {
+    color: #ffffff;
+    background: rgba(255,255,255,0.1);
+}
+
+.nav-item.active {
+    color: #00d4aa;
+    background: rgba(0,212,170,0.1);
+}
+
+/* Enhanced Search Section */
+.search-section {
+    background: linear-gradient(135deg, #252526 0%, #2d2d30 100%);
+    border-bottom: 1px solid #3e3e42;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.search-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.search-header {
+    flex-shrink: 0;
+    text-align: left;
+}
+
+.search-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-title i {
+    color: #00d4aa;
+    font-size: 22px;
+}
+
+.search-subtitle {
+    color: #cccccc;
+    font-size: 13px;
+    opacity: 0.8;
+    margin: 0;
+}
+
+.search-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: none;
+    background: #3c3c3c;
+    border: 2px solid #5a5a5a;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.input-group:focus-within {
+    border-color: #00d4aa;
+    box-shadow: 0 0 0 3px rgba(0,212,170,0.1);
+}
+
+.input-icon {
+    padding: 0 15px;
+    color: #888;
+    font-size: 18px;
+}
+
+.repo-search {
+    flex: 1;
+    padding: 16px 10px;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 16px;
+    outline: none;
+}
+
+.repo-search::placeholder {
+    color: #888;
+}
+
+.load-btn {
+    background: linear-gradient(135deg, #00d4aa 0%, #00b894 100%);
+    color: white;
+    border: none;
+    padding: 16px 24px;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 180px;
+    justify-content: center;
+}
+
+.load-btn:hover {
+    background: linear-gradient(135deg, #00b894 0%, #00a085 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,212,170,0.3);
+}
+
+.load-btn:active {
+    transform: translateY(0);
+}
+
+@keyframes pulse-glow {
+    0%, 100% { 
+        box-shadow: 0 4px 15px rgba(0,212,170,0.2);
+    }
+    50% { 
+        box-shadow: 0 4px 25px rgba(0,212,170,0.4);
+    }
+}
+
+.search-examples {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.examples-label {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.example-btn {
+    background: linear-gradient(135deg, #3c3c3c 0%, #4a4a4a 100%);
+    border: 2px solid #00d4aa;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+    box-shadow: 0 4px 15px rgba(0,212,170,0.2);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.example-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+    transition: left 0.5s ease;
+}
+
+.example-btn:hover::before {
+    left: 100%;
+}
+
+.example-btn:hover {
+    border-color: #ffffff;
+    color: #ffffff;
+    background: linear-gradient(135deg, #00d4aa 0%, #00b894 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0,212,170,0.4);
+    animation: none; /* Stop the pulse when hovering */
+}
+
+.example-btn:active {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(0,212,170,0.3);
+}
+
+.example-btn::after {
+    content: "→";
+    margin-left: 8px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    font-weight: bold;
+}
+
+.example-btn:hover::after {
+    opacity: 1;
+}
+
+/* Tooltip for example buttons */
+.example-btn {
+    position: relative;
+}
+
+.example-btn:before {
+    content: "Click to load this repository";
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2d2d30;
+    color: #ffffff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    margin-bottom: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    border: 1px solid #00d4aa;
+}
+
+.example-btn:hover:before {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Status Bar */
+.status-bar {
+    background: #007acc;
+    color: #ffffff;
+    padding: 4px 20px;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 24px;
+}
+
+.status-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.separator {
+    color: rgba(255,255,255,0.5);
+}
+
+.status-indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #4CAF50;
+}
+
+.status-indicator.online {
+    background: #4CAF50;
+    box-shadow: 0 0 4px rgba(76,175,80,0.5);
+}
+
+/* Alert Container */
+.alert-container {
+    padding: 0 20px;
+    min-height: 0;
+}
+
+.alert {
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin: 8px 0;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.alert.loading {
+    background: rgba(33,150,243,0.1);
+    border-left: 4px solid #2196F3;
+    color: #64B5F6;
+}
+
+.alert.success {
+    background: rgba(76,175,80,0.1);
+    border-left: 4px solid #4CAF50;
+    color: #81C784;
+}
+
+.alert.error {
+    background: rgba(244,67,54,0.1);
+    border-left: 4px solid #f44336;
+    color: #e57373;
+}
+
+/* Main Workspace */
+.main-workspace {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* Panels */
+.left-panel {
+    width: 320px;
+    background: #252526;
+    border-right: 1px solid #3e3e42;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.right-panel {
+    flex: 1;
+    background: #1e1e1e;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.panel {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.repo-panel {
+    min-height: 200px;
+    border-bottom: 1px solid #3e3e42;
+}
+
+.file-panel {
+    flex: 1;
+}
+
+.content-panel {
+    flex: 1;
+}
+
+/* Panel Headers */
+.panel-header {
+    background: #2d2d30;
+    padding: 12px 16px;
+    border-bottom: 1px solid #3e3e42;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 44px;
+}
+
+.panel-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #cccccc;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.panel-actions {
+    display: flex;
+    gap: 4px;
+}
+
+.btn-icon-small {
+    background: transparent;
+    border: none;
+    color: #cccccc;
+    padding: 4px 6px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: all 0.2s ease;
+}
+
+.btn-icon-small:hover {
+    background: rgba(255,255,255,0.1);
+    color: #ffffff;
+}
+
+/* Panel Content */
+.panel-content {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Repository Details */
+.repo-details {
+    padding: 16px;
+}
+
+.repo-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.repo-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0;
+}
+
+.repo-visibility {
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.repo-visibility.public {
+    background: rgba(76, 175, 80, 0.15);
+    color: #4CAF50;
+    border: 1px solid rgba(76, 175, 80, 0.3);
+}
+
+.repo-visibility.private {
+    background: rgba(255, 152, 0, 0.15);
+    color: #FF9800;
+    border: 1px solid rgba(255, 152, 0, 0.3);
+}
+
+.repo-description {
+    font-size: 13px;
+    color: #cccccc;
+    line-height: 1.4;
+    margin-bottom: 16px;
+}
+
+.repo-stats {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #3e3e42;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.stat-icon {
+    font-size: 14px;
+}
+
+.stat-value {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.stat-label {
+    font-size: 10px;
+    color: #888888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.repo-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.meta-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.meta-label {
+    font-size: 11px;
+    color: #888888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.meta-value {
+    font-size: 12px;
+    color: #cccccc;
+    font-weight: 500;
+}
+
+.repo-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: #888888;
+}
+
+.placeholder-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+    opacity: 0.6;
+    color: #00d4aa;
+}
+
+.placeholder-icon i {
+    font-size: 48px;
+}
+
+.placeholder-text h4 {
+    color: #cccccc;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.placeholder-text p {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.placeholder-features {
+    margin-top: 16px;
+    text-align: left;
+}
+
+.feature-item {
+    font-size: 12px;
+    color: #888888;
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.feature-item i {
+    color: #00d4aa;
+    font-size: 14px;
+    width: 16px;
+}
+
+/* Branch Section */
+.branch-section {
+    padding: 16px;
+    border-top: 1px solid #3e3e42;
+}
+
+.input-label {
+    display: block;
+    font-size: 11px;
+    color: #cccccc;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.branch-select {
+    width: 100%;
+    padding: 6px 8px;
+    background: #3c3c3c;
+    border: 1px solid #5a5a5a;
+    border-radius: 3px;
+    color: #ffffff;
+    font-size: 13px;
+}
+
+/* File Tree */
+.file-tree {
+    flex: 1;
+    overflow-y: auto;
+    padding: 8px;
+}
+
+.tree-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    color: #888888;
+}
+
+.file-item {
+    display: flex;
+    align-items: center;
+    padding: 6px 12px;
+    margin: 1px 0;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 13px;
+    color: #cccccc;
+    transition: all 0.15s ease;
+    word-break: break-all;
+}
+
+.file-item:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+.file-item.selected {
+    background: rgba(0,212,170,0.15);
+    color: #00d4aa;
+}
+
+.file-item.folder {
+    color: #dcb67a;
+    font-weight: 500;
+}
+
+.file-item.folder::before {
+    content: "📁";
+    margin-right: 8px;
+    font-size: 14px;
+}
+
+.file-item.file::before {
+    content: "📄";
+    margin-right: 8px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* Breadcrumb */
+.breadcrumb-container {
+    flex: 1;
+}
+
+.breadcrumb {
+    font-size: 13px;
+    color: #888888;
+}
+
+.breadcrumb-item {
+    color: #cccccc;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.breadcrumb-item:hover {
+    color: #00d4aa;
+}
+
+.breadcrumb-item:not(:last-child)::after {
+    content: " / ";
+    color: #666666;
+    margin: 0 4px;
+}
+
+/* File Content */
+.file-content {
+    flex: 1;
+    overflow: auto;
+    background: #1e1e1e;
+}
+
+.content-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+    color: #888888;
+    padding: 40px;
+}
+
+.content-placeholder .placeholder-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+    opacity: 0.4;
+}
+
+.content-placeholder .placeholder-text h4 {
+    font-size: 18px;
+    color: #cccccc;
+    margin-bottom: 12px;
+}
+
+.content-placeholder .placeholder-text p {
+    font-size: 14px;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+pre {
+    background: #2d2d30;
+    color: #d4d4d4;
+    padding: 20px;
+    margin: 16px;
+    border-radius: 4px;
+    border: 1px solid #3e3e42;
+    overflow-x: auto;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.binary-file {
+    text-align: center;
+    padding: 40px;
+    margin: 16px;
+    background: #252526;
+    border: 1px solid #3e3e42;
+    border-radius: 4px;
+    color: #888888;
+}
+
+.download-link {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 8px 16px;
+    background: #0e639c;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background 0.2s ease;
+}
+
+.download-link:hover {
+    background: #1177bb;
+}
+
+.loading-spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #3e3e42;
+    border-top: 2px solid #00d4aa;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-right: 8px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #2d2d30;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #424242;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #4e4e4e;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .left-panel {
+        width: 280px;
+    }
+    
+    .search-wrapper {
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+    }
+    
+    .search-header {
+        text-align: center;
+        align-self: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .app-header {
+        flex-direction: column;
+        height: auto;
+        padding: 12px;
+        gap: 12px;
+    }
+    
+    .header-left {
+        gap: 20px;
+    }
+    
+    .search-section {
+        padding: 15px;
+    }
+    
+    .search-wrapper {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+    }
+    
+    .search-header {
+        text-align: center;
+    }
+    
+    .search-examples {
+        justify-content: center;
+    }
+    
+    .main-workspace {
+        flex-direction: column;
+    }
+    
+    .left-panel {
+        width: 100%;
+        height: 300px;
+        border-right: none;
+        border-bottom: 1px solid #3e3e42;
+    }
+}
